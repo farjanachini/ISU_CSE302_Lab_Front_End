@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Index_1037</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Optional: Bootstrap icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body,
+.bg-light,
+.bg-white,
+.alibaba-fixed-header,
+.alibaba-fixed-row,
+footer,
+.card,
+.offcanvas,
+.modal-content,
+.navbar,
+header,
+main,
+aside,
+section {
+  background-color: #f2f2f2 !important;
+  color: #fdfafa !important;
+}
+
+/* General text color */
+body,
+a,
+.navbar-brand,
+.card-title,
+.card-body,
+.form-control,
+.form-select,
+.list-group-item,
+.text-muted,
+.text-primary,
+.text-secondary,
+.text-success,
+.text-danger,
+.text-warning,
+.text-info,
+.text-light,
+.text-dark,
+.btn,
+.btn-outline-secondary,
+.btn-outline-primary,
+.btn-primary,
+.small,
+h1, h2, h3, h4, h5, h6,
+label,
+input,
+select,
+option,
+footer .text-muted {
+  color: #fff !important;
+  background-color: transparent;
+}
+
+/* Button adjustments */
+.btn-outline-secondary,
+.btn-outline-primary {
+  border-color: #fff !important;
+  color: #fff !important;
+  background-color: transparent !important;
+}
+.btn-outline-secondary:hover,
+.btn-outline-primary:hover,
+.btn-primary:hover,
+.btn:focus {
+  background-color: #444 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+.btn-primary {
+  background-color: #222 !important;
+  border-color: #fff !important;
+  color: #fff !important;
+}
+.btn-primary:hover {
+  background-color: #333 !important;
+  color: #fff !important;
+}
+
+/* Card background and text */
+.card {
+  background-color: #111 !important;
+  color: #fff !important;
+  border-color: #222 !important;
+}
+
+/* Modal background */
+.modal-content {
+  background-color: #111 !important;
+  color: #fff !important;
+  border-color: #222 !important;
+}
+
+/* Offcanvas background */
+.offcanvas {
+  background-color: #111 !important;
+  color: #fff !important;
+}
+
+/* Navbar background and text */
+.navbar,
+.alibaba-fixed-header,
+.alibaba-fixed-row {
+  background-color: #000 !important;
+  color: #fff !important;
+  /* Removed border-bottom for separating line */
+}
+
+/* Sidebar */
+aside .card,
+aside .list-group-item {
+  background: #111 !important;
+  color: #fff !important;
+}
+
+/* Form controls */
+.form-control,
+.form-select {
+  background-color: #222 !important;
+  color: #fff !important;
+  border-color: #444 !important;
+}
+.form-control::placeholder {
+  color: #bbb !important;
+  opacity: 1;
+}
+
+/* List group items */
+.list-group-item {
+  background-color: #222 !important;
+  color: #fff !important;
+  border-color: #333 !important;
+}
+.list-group-item.active,
+.list-group-item-action:active {
+  background-color: #333 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+/* Hover text tooltip */
+.hover-text .hover-label {
+  background: #222 !important;
+  color: #fff !important;
+}
+
+/* Badge */
+.badge.bg-danger {
+  background-color: #c00 !important;
+  color: #fff !important;
+}
+
+/* Footer */
+footer {
+  background-color: #111 !important;
+  color: #fff !important;
+  border-top: 1px solid #222 !important;
+}
+
+/* Links */
+a, a:visited, a:focus, a:active {
+  color: #4da3ff !important;
+}
+a:hover {
+  color: #fff !important;
+  text-decoration: underline;
+}
+    .hover-text-group {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hover-text {
+      position: relative;
+      cursor: pointer;
+    }
+    .hover-text .hover-label {
+      visibility: hidden;
+      opacity: 0;
+      background: #222;
+      color: #fff;
+      text-align: center;
+      border-radius: 4px;
+      padding: 2px 8px;
+      position: absolute;
+      z-index: 9999;
+      bottom: -30px;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      transition: opacity 0.15s;
+      font-size: 12px;
+      pointer-events: none;
+    }
+    .hover-text:hover .hover-label,
+    .hover-text:focus .hover-label {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    /* Fixed rows styling */
+    .alibaba-fixed-header {
+      position: fixed;
+      left: 0;
+      right: 0;
+      top: 0;
+      z-index: 1040;
+      background: #fff;
+      box-shadow: 0 1px 6px 0 rgba(0,0,0,.07);
+    }
+    .alibaba-fixed-row {
+      background: #fff;
+      /* Removed border-bottom: 1px solid #eee; */
+      min-width: 1200px;
+    }
+    .alibaba-fixed-row .container {
+      min-width: 1200px;
+    }
+    body {
+      padding-top: 120px; /* Height of fixed header rows */
+      min-width: 1200px;
+    }
+    @media (max-width: 1200px) {
+      .alibaba-fixed-header,
+      .alibaba-fixed-row,
+      .container {
+        min-width: 1200px !important;
+      }
+      body {
+        min-width: 1200px;
+        overflow-x: auto;
+      }
+    }
+  /* Row background color */
+  .features-row {
+    background-color: #7b3131; /* Dark gray for the row */
+    border-radius: 12px;    /* Optional: slightly curved edges for the row */
+    overflow-x: auto;       /* Allow horizontal scrolling if needed */
+  }
+
+  /* Boxes inside the row */
+  .feature-box {
+    width: 280px;           /* Fixed width */
+    min-width: 280px;       /* Prevent shrinking */
+    border-radius: 12px;    /* Curved corners */
+    background-color: rgb(66, 11, 11);  /* Red background for boxes */
+    color: #fff;
+    flex-shrink: 0;         /* Prevent shrinking */
+  }
+
+  .feature-box h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .feature-box p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  /* Spacing between boxes */
+  .row.flex-nowrap {
+    gap: 1rem;
+  }
+
+/* Left responsive heading */
+.stats-heading {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  color: black !important;  /* !important add korlam */
+  font-weight: bold;
+}
+
+  /* Right fixed-size stat boxes */
+  .stat-box {
+    width: 140px;       /* fixed width */
+    text-align: left;
+    flex-shrink: 0;     /* prevent shrinking */
+    color: red ;         /* default text color red */
+  }
+
+  .stat-box h3 {
+    font-size: 1.5rem;  /* proper unit added */
+    margin-bottom: 0.25rem;
+    color: red !important;          /* ensure red */
+  }
+
+  .stat-box p {
+    font-size: 0.9rem;
+    margin: 0;
+    color: rgb(0, 0, 0);          /* ensure paragraph text is red */
+  }
+
+  /* Optional: add spacing between two rows of stat boxes */
+  .stats-row .d-flex + .d-flex {
+    margin-top: 0.5rem;
+  }
+
+/* BUTTON GRID CHANGES FOR TASK */
+.button-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: nowrap;
+  justify-content: center;
+  margin-bottom: 28px !important; /* Add vertical gap between rows */
+}
+
+/* Fully round, equal-sized buttons */
+.round-btn {
+  border-radius: 50% !important;
+  min-width: 110px !important;
+  width: 110px !important;
+  height: 110px !important;
+  color: #000 !important;         /* Text color black */
+  background-color: #fff !important; /* White background */
+  border: 2px solid #adb5bd !important;  /* Gray border */
+  font-size: 1rem;
+  white-space: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 500;
+  padding: 8px;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 16px 0 rgba(0,0,0,0.02);
+  cursor: pointer;
+}
+
+/* Optional: hover effect */
+.round-btn:hover, .round-btn:focus {
+  background-color: #0d6efd !important;
+  color: #fff !important;
+  border-color: #0d6efd !important;
+}
+</style>
+</head>
+<body class="bg-light">
+
+  <!-- FIXED HEADER: NAVBAR -->
+  <div class="alibaba-fixed-header">
+    <nav class="navbar navbar-expand-lg navbar-white bg-white shadow-sm py-2">
+      <div class="container d-flex align-items-center justify-content-between" style="min-width:1200px;">
+        <!-- Brand -->
+        <a class="navbar-brand fw-bold text-primary" href="#">Alibaba<span class="text-muted">.mini</span></a>
+
+        <!-- Removed search form -->
+
+        <!-- RIGHT HEADER OPTIONS  -->
+        <div class="d-flex align-items-center hover-text-group">
+
+          <!-- Deliver to -->
+<div class="me-3 text-muted small">
+  Deliver to:
+  <div class="d-flex align-items-center mt-1">
+    <img src="https://flagcdn.com/24x18/bd.png" alt="BD Flag" width="24" height="18" class="rounded border me-1">
+    <span class="fw-semibold">BD</span>
+  </div>
+</div>
+          <!-- English - BDT -->
+          <div class="hover-text me-2 d-flex align-items-center">
+            <i class="bi bi-globe me-1"></i>
+            <span>English - BDT</span>
+            <span class="hover-label">English - BDT</span>
+          </div>
+
+          <!-- Shop -->
+          <div class="hover-text me-2 d-flex align-items-center">
+            <i class="bi bi-shop me-1"></i>
+            <span>Shop</span>
+            <span class="hover-label">Shop</span>
+          </div>
+
+          <!-- Sign in -->
+          <div class="hover-text me-2 d-flex align-items-center">
+            <i class="bi bi-person me-1"></i>
+            <span>Sign in</span>
+            <span class="hover-label">Sign in</span>
+          </div>
+
+          <!-- Create account -->
+          <a class="btn btn-primary ms-2" href="#">Create account</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- FIXED SECOND ROW (just below Alibaba) -->
+    <div class="alibaba-fixed-row">
+      <div class="container d-flex align-items-center justify-content-between py-1" style="min-width:1200px;">
+        <!-- Left options -->
+        <div class="d-flex align-items-center gap-3">
+          <div class="hover-text">
+            <span class="fw-semibold">All Categories</span>
+            <span class="hover-label">All Categories</span>
+          </div>
+          <div class="hover-text">
+            <span>Featured Selections</span>
+            <span class="hover-label">Featured Selections</span>
+          </div>
+          <div class="hover-text">
+            <span>Order Protection</span>
+            <span class="hover-label">Order Protection</span>
+          </div>
+        </div>
+        <!-- Right options -->
+        <div class="d-flex align-items-center gap-3">
+          <div class="hover-text">
+            <span>AI Sourcing Agent</span>
+            <span class="hover-label">AI Sourcing Agent</span>
+          </div>
+          <div class="hover-text">
+            <span>Buyer Central</span>
+            <span class="hover-label">Buyer Central</span>
+          </div>
+          <div class="hover-text">
+            <span>Help Center</span>
+            <span class="hover-label">Help Center</span>
+          </div>
+          <div class="hover-text">
+            <span>App & Extension</span>
+            <span class="hover-label">App & Extension</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- END FIXED HEADER -->
+<!-- HERO -->
+<header class="container my-4 p-0" style="margin-top: 0 !important;">
+  <div class="position-relative rounded shadow-sm" 
+       style="background-image: url('https://s.alicdn.com/@img/imgextra/i4/O1CN01ustqhi1uwarh_!!6000000002452-0-tps-3840-1248.jpg_q60.jpg'); 
+              background-size: cover; 
+              background-position: center top; 
+              background-repeat: no-repeat;
+              height: 400px;  /* adjust as needed */
+              color: #fff;">
+
+    <!-- Overlay to make text readable -->
+    <div style="background: rgba(0,0,0,0.4); padding: 2rem; border-radius: 0.5rem; height: 100%; display: flex; flex-direction: column; justify-content: center;">
+
+      <!-- First row: Video icon + Learn about Alibaba.com -->
+      <div class="d-flex align-items-center gap-2 mb-3">
+        <button id="playVideoBtn" class="btn btn-primary d-flex align-items-center justify-content-center" style="width:30px; height:30px; border-radius:50%;">
+          <i class="bi bi-play-fill"></i>
+        </button>
+        <div>
+          <span class="fw-semibold">Learn about Alibaba.com</span><br>
+        </div>
+      </div>
+
+      <!-- Second row: Larger split line -->
+      <div class="fw-bold mb-3" style="font-size:1.5rem; line-height:1.3;">
+        <div>The leading B2B ecommerce platform for</div>
+        <div>global trade</div>
+      </div>
+
+      <!-- Third row: Large search bar -->
+      <div class="position-relative mb-3" style="max-width:700px;">
+        <input type="text" id="mainSearchInput" class="form-control rounded-pill ps-3 pe-5" placeholder="">
+
+        <i class="bi bi-camera-fill position-absolute" 
+           style="right:120px; top:50%; transform:translateY(-50%); cursor:pointer; color:#fff; font-size:1.2rem;"></i>
+
+        <button class="btn btn-primary rounded-pill position-absolute d-flex align-items-center gap-2 px-3" 
+                style="right:0; top:50%; transform:translateY(-50%);">
+          <i class="bi bi-search"></i> Search
+        </button>
+      </div>
+
+      <!-- Frequently searched buttons -->
+      <div class="d-flex align-items-center gap-2 flex-wrap" style="max-width:700px;">
+        <span class="small text-light">Frequently searched:</span>
+        <button class="btn btn-outline-light btn-sm freq-btn">iPhones 15 Pro Max</button>
+        <button class="btn btn-outline-light btn-sm freq-btn">Labubu</button>
+        <button class="btn btn-outline-light btn-sm freq-btn">Watch</button>
+        <button class="btn btn-outline-light btn-sm freq-btn">Women's Intimates</button>
+      </div>
+
+    </div>
+  </div>
+</header>
+<!-- FEATURES ROW -->
+<div class="container my-5">
+  <div class="row justify-content-between flex-nowrap features-row p-4">
+    <!-- First Box -->
+    <div class="feature-box p-4 me-3">
+      <h4>Millions of business offerings</h4>
+      <p>Explore products and suppliers for your business from millions of offerings worldwide.</p>
+    </div>
+
+    <!-- Second Box -->
+    <div class="feature-box p-4 me-3">
+      <h4>Assured quality and transactions</h4>
+      <p>Ensure production quality from verified suppliers, with your orders protected from payment to delivery.</p>
+    </div>
+
+    <!-- Third Box -->
+    <div class="feature-box p-4 me-3">
+      <h4>One-stop trading solution</h4>
+      <p>Order seamlessly from product/supplier search to order management, payment, and fulfillment.</p>
+    </div>
+
+    <!-- Fourth Box -->
+    <div class="feature-box p-4">
+      <h4>Tailored trading experience</h4>
+      <p>Get curated benefits, such as exclusive discounts, enhanced protection, and extra support, to help grow your business every step of the way.</p>
+    </div>
+  </div>
+</div>
+
+<!-- STATISTICS ROW -->
+<div class="container my-5">
+  <div class="row align-items-center stats-row">
+    <!-- Left: Big responsive text -->
+    <div class="col-md-6 mb-3 mb-md-0">
+      <h2 class="stats-heading" >Explore millions of offerings tailored to your business needs</h2>
+    </div>
+
+    <!-- Right: Fixed numbers in two rows -->
+    <div class="col-md-6">
+      <!-- First row -->
+      <div class="d-flex mb-2">
+        <div class="stat-box me-3">
+          <h3>200M+</h3>
+          <p>products</p>
+        </div>
+        <div class="stat-box">
+          <h3>200K+</h3>
+          <p>suppliers</p>
+        </div>
+      </div>
+      <!-- Second row -->
+      <div class="d-flex">
+        <div class="stat-box me-3">
+          <h3>5,900</h3>
+          <p>product categories</p>
+        </div>
+        <div class="stat-box">
+          <h3>200+</h3>
+          <p>countries and regions</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ... previous HTML ... -->
+
+<!-- BUTTON GRID ROW -->
+<div class="container my-5">
+  <div class="d-flex align-items-center justify-content-center gap-3 flex-column flex-md-row">
+    <button id="loadPrevBtn" class="arrow-btn me-md-2 mb-3 mb-md-0 d-none" aria-label="Previous">
+      <i class="bi bi-arrow-left"></i>
+    </button>
+    <div id="buttonGrid" class="button-grid"></div>
+    <button id="loadMoreBtn" class="arrow-btn ms-md-2" aria-label="Next">
+      <i class="bi bi-arrow-right"></i>
+    </button>
+  </div>
+</div>
+<!-- DISCOVER OPPORTUNITY ROW FIXED WIDTH -->
+<div class="container my-5">
+  <h3 class="text-center mb-4" style="color:black !important;">Discover your next business opportunity</h3>
+
+  <div class="row g-3">
+    <!-- 1st Column -->
+    <div class="col-md-4">
+      <div class="rounded-4 p-3 h-100 d-flex flex-column" style="background:#ebe8e8; min-height:300px;">
+        <div class="d-flex justify-content-between mb-2">
+          <span class="fw-bold" style="color:black !important;">Top ranking</span>
+          <a href="#" style="text-decoration:none; color:black !important;">View more</a>
+        </div>
+        <div class="flex-grow-1" style="background:#d3c6c6; border-radius:4px;"></div>
+      </div>
+    </div>
+
+    <!-- 2nd Column -->
+    <div class="col-md-4">
+      <div class="rounded-4 p-3 h-100 d-flex flex-column" style="background:#f2f2f2; min-height:300px;">
+        <div class="d-flex justify-content-between mb-2">
+          <span class="fw-bold" style="color:black !important;">New arrivals</span>
+          <a href="#" style="text-decoration:none; color:black !important;">View more</a>
+        </div>
+        <div class="flex-grow-2 mb-2" style="background:#b9b2b2; border-radius:4px;"></div>
+        <div class="flex-grow-1" style="background:#ffe6e6; border-radius:4px;"></div>
+      </div>
+    </div>
+
+    <!-- 3rd Column -->
+    <div class="col-md-4">
+      <div class="rounded-4 p-3 h-100 d-flex flex-column" style="background:#f2f2f2; min-height:300px;">
+        <div class="d-flex justify-content-between mb-2">
+          <span class="fw-bold" style="color:black !important;">Top deals</span>
+          <a href="#" style="text-decoration:none; color:black !important;">View more</a>
+        </div>
+        <div class="flex-grow-1 mb-2" style="background:#d9f0ff; border-radius:4px;"></div>
+        <div class="flex-grow-2" style="background:#e6f7ff; border-radius:4px;"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container my-5">
+  <!-- Heading -->
+  <div class="row mb-4">
+    <div class="col">
+      <h2 class="fw-bold" style="color:black !important">Source direct-from-factory</h2>
+    </div>
+  </div>
+
+  <!-- 3 Columns -->
+  <div class="row g-4">
+    <!-- 1st Column -->
+    <div class="col-md-4">
+      <div class="rounded-4 p-4 h-100 d-flex flex-column justify-content-between" style="background:#e9f7ef; min-height:220px; box-shadow:0 2px 8px rgba(0,0,0,0.03);">
+        <div class="d-flex justify-content-end">
+          <span class="fw-semibold" style="color:#219150;">Get samples</span>
+        </div>
+        <div class="d-flex justify-content-end mt-auto">
+          <a href="#" class="fw-semibold" style="color:#219150; text-decoration:none;">View more</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2nd Column -->
+    <div class="col-md-4">
+      <div class="rounded-4 p-4 h-100 d-flex flex-column justify-content-between" style="background:#fdf6e3; min-height:220px; box-shadow:0 2px 8px rgba(0,0,0,0.03);">
+        <div class="d-flex justify-content-end">
+          <span class="fw-semibold" style="color:#bfa12e;">Take factory live tour</span>
+        </div>
+        <div class="d-flex justify-content-end mt-auto">
+          <a href="#" class="fw-semibold" style="color:#bfa12e; text-decoration:none;">View Live</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3rd Column -->
+    <div class="col-md-4">
+      <div class="rounded-4 p-4 h-100 d-flex flex-column justify-content-between" style="background:#e3f0fd; min-height:220px; box-shadow:0 2px 8px rgba(0,0,0,0.03);">
+        <div class="d-flex justify-content-end">
+          <span class="fw-semibold" style="color:#2176b9;">Connect with top ranking manufacturers</span>
+        </div>
+        <div class="d-flex justify-content-end mt-auto">
+          <a href="#" class="fw-semibold" style="color:#2176b9; text-decoration:none;">View more</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ...rest of HTML unchanged... -->
+
+  <!-- MAIN -->
+<main class="container mb-5">
+  <div class="row">
+
+    <!-- SIDEBAR removed -->
+
+    <!-- PRODUCTS -->
+    <section class="col-lg-12">
+      <div id="productGrid" class="row g-3"></div>
+      <div id="noResults" class="text-center text-muted py-5 d-none">No products found.</div>
+    </section>
+  </div>
+</main>
+
+
+  <!-- CART OFFCANVAS -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartCanvas" aria-labelledby="cartCanvasLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cartCanvasLabel">Cart</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItems" class="mb-3 overflow-auto"></div>
+      <div class="mt-auto">
+        <div class="d-flex justify-content-between mb-2">
+          <strong>Total:</strong>
+          <strong id="cartTotal">$0.00</strong>
+        </div>
+        <button id="checkoutBtn" class="btn btn-success w-100">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK VIEW MODAL -->
+  <div class="modal fade" id="quickViewModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="qvTitle">Product</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-3">
+            <div class="col-md-5">
+              <img id="qvImg" src="" class="img-fluid rounded" alt="product image">
+            </div>
+            <div class="col-md-7">
+              <h4 id="qvPrice" class="text-primary"></h4>
+              <p class="small text-muted" id="qvMeta"></p>
+              <p id="qvDesc">Detailed product description — features, MOQ, packaging, shipping & lead time shown here.</p>
+              <div class="d-flex gap-2">
+                <button id="qvAdd" class="btn btn-primary">Add to Cart</button>
+                <button class="btn btn-outline-secondary">Contact Supplier</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-white border-top py-3">
+  <div class="container d-flex justify-content-between" style="color: black !important;">
+    <small style="color: black !important;">© <span id="year"></span> Alibaba.mini — Prototype</small>
+    <div style="color: black !important;" class="small">About · Help · Terms</div>
+  </div>
+</footer>
+
+  <script>
+  // Frequently searched buttons functionality
+  const freqButtons = document.querySelectorAll('.freq-btn');
+  const searchInput = document.getElementById('mainSearchInput');
+
+  freqButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      searchInput.value = btn.textContent;
+      searchInput.focus();
+    });
+  });
+
+  // Auto-cycle text from frequently searched buttons
+  let freqIndex = 0;
+  function cycleFrequentSearch() {
+    searchInput.value = freqButtons[freqIndex].textContent;
+    freqIndex = (freqIndex + 1) % freqButtons.length;
+  }
+
+  // Change every 3 seconds
+  setInterval(cycleFrequentSearch, 3000);
+
+  // Initialize immediately
+  cycleFrequentSearch();
+</script>
+<script>
+const buttonSets = [
+  [
+    "Electronics","Mobile Phones","Computers & Laptops","Tablets",
+    "Cameras","Televisions","Home Appliances","Kitchen Appliances",
+    "Furniture","Clothing & Apparel","Footwear","Accessories",
+    "Watches","Jewelry","Beauty & Personal Care","Health & Wellness Products"
+  ],
+  [
+    "Sports & Outdoors","Toys & Hobbies","Automobiles & Motorcycles","Tools & Hardware",
+    "Office & School Supplies","Bags & Luggage","Food & Beverage","Pet Supplies",
+    "Gardening","Lighting","Home Improvement","Security & Protection",
+    "Baby Products","Festive & Party Supplies","Musical Instruments","Stationery"
+  ],
+  [
+    "Packaging & Printing","Machinery","Construction & Real Estate","Chemicals",
+    "Minerals & Metallurgy","Energy","Gifts & Crafts","Apparel Machinery",
+    "Electrical Equipment","Shoes & Accessories","Mother & Kids","Consumer Electronics",
+    "Medical Devices","Personal Care Appliances","Luggage","Textiles & Leather"
+  ]
+];
+
+let currentSet = 0;
+
+function renderButtons(setIdx) {
+  const grid = document.getElementById("buttonGrid");
+  grid.innerHTML = '';
+  // 2 rows, 8 per row
+  const set = buttonSets[setIdx];
+  for (let row = 0; row < 2; row++) {
+    const buttonRow = document.createElement('div');
+    buttonRow.className = 'button-row';
+    for (let i = 0; i < 8; i++) {
+      const idx = row * 8 + i;
+      if (set[idx]) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'btn round-btn btn-sm';
+        btn.textContent = set[idx];
+        buttonRow.appendChild(btn);
+      }
+    }
+    grid.appendChild(buttonRow);
+  }
+  // Show/hide arrows
+  document.getElementById('loadPrevBtn').classList.toggle('d-none', setIdx === 0);
+  document.getElementById('loadMoreBtn').classList.toggle('d-none', setIdx === buttonSets.length - 1);
+}
+
+// Initial render
+renderButtons(currentSet);
+
+document.getElementById('loadMoreBtn').addEventListener('click', function() {
+  if (currentSet < buttonSets.length - 1) {
+    currentSet += 1;
+    renderButtons(currentSet);
+  }
+});
+document.getElementById('loadPrevBtn').addEventListener('click', function() {
+  if (currentSet > 0) {
+    currentSet -= 1;
+    renderButtons(currentSet);
+  }
+});
+</script>
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- App JS -->
+  <script src="script.js"></script>
+  <script>
+    // Set year in footer
+    document.addEventListener("DOMContentLoaded", function () {
+      document.getElementById("year").textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>
